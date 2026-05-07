@@ -1,2 +1,17 @@
-# Fechamento-de-Caixa-FARMACENTRO-2026-
-Cash flow prediction system developed for a pharmacy to estimate real-time cashier balance, track cash withdrawals (“sangria”), and help identify discrepancies before closing. Built without direct integration with the third-party POS system.
+# Cash Flow Prediction System
+
+Sistema desenvolvido para prever valores de fechamento de caixa em tempo real e ajudar a identificar divergências antes do fechamento oficial.
+
+## Tecnologias
+- Python
+- Tkinter
+
+## Funcionalidades
+- Registro de entradas e saídas
+- Controle de sangria
+- Previsão de fechamento
+- Interface gráfica simples
+
+## Objetivo
+Auxiliar operadores de caixa em um ambiente com sistema terceirizado sem integração direta.
+
